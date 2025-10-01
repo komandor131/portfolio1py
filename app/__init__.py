@@ -1,0 +1,1 @@
+﻿"""TimePad bot package."""
